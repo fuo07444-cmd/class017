@@ -478,7 +478,7 @@ bridge.add(rail2);
 // 橋の位置と向き
 // ================================
 
-bridge.position.set(6, 0.12, -5.5);
+bridge.position.set(6, -0.5, -5.5);
 
 bridge.rotation.y = -Math.PI / 4;
 
